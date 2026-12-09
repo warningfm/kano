@@ -1225,8 +1225,12 @@ http://cdn.nng.cloudns.us/live/m3u8/id/6183ec225226ccc.m3u8
 #EXTINF:-1 tvg-logo="https://cdn1.mbahnunungonline.net/img/f69c7be1aa497aaa87f40d2306c4b3578.png?v=1.0.0.1" group-title="📻 Radio", Radio Bintang Tenggara
 http://sv.stri.my.id/listen/radio_bintang_tenggara_2.0/rbtfm
 
-#EXTINF:-1 tvg-logo="https://cdn4.mbahnunungonline.net/img/sbradio.png?v=1.0.0.1" group-title="📻 Radio", Radio Suara Banyuwangi
-http://a7.alhastream.com:5423/radio
+#EXTINF:-1 tvg-logo="https://static.mytuner.mobi/media/tvos_radios/528/suara-banyuwangi.cba7aa74.png?v=1.0.0.1" group-title="📻 Radio", Radio Suara Banyuwangi
+http://a7.alhastream.com:5423/radio?type=https&amp;nocache=377274
+
+#EXTINF:-1 tvg-logo="https://cdn4.mbahnunungonline.net/img/nn-Cover.png?v=1.0.0.1" group-title="📻 Radio", mbah nunung online
+https://scure.streaming.id:8000/mbahnunungonline
+#https://stream.zeno.fm/duauceloe8bvv
 
 #EXTINF:-1 tvg-logo="https://static.mytuner.mobi/media/tvos_radios/35cgxzahyytq.jpeg?v=1.0.0.1" group-title="📻 Radio", Radio Suara Soneta
 https://a2.siar.us:8250/radio.mp3
@@ -1259,16 +1263,11 @@ http://wijayafm.onlivestreaming.net:9880/stream
 https://stream-ssl.arenastreaming.com:8000/jakarta
 
 #EXTINF:-1 tvg-logo="https://cdn1.mbahnunungonline.net/img/QSihv0u.png?v=1.0.0.1" group-title="📻 Radio", Sonora FM
-https://cast1.my-control-panel.com/proxy/radioso1/stream
+https://sonora-radio.arenastreaming.com/8130/stream
 
 #EXTINF:-1 tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/938/iswara-jakarta.3c482bf1.jpg?v=1.0.0.1" group-title="📻 Radio", I Swara
 http://stream.radiojar.com/4ywdgup3bnzuv
 
-#EXTINF:-1 tvg-logo="https://i1.sndcdn.com/avatars-000151559200-iaiyaf-t1080x1080.jpg?v=1.0.0.1" group-title="📻 Radio", Cosmopolitan FM
-http://n02.radiojar.com/u7d8heq3bnzuv
 
-#EXTINF:-1 tvg-logo="https://op-static.files.joox.com/weaver/traxnew-1640968342930.jpg?v=1.0.0.1" group-title="📻 Radio", Trax FM
-#https://n11.radiojar.com/rrqf78p3bnzuv
-https://stream-ssl.arenastreaming.com:8001/trax
 
 #EXTM3U billed-msg="😎⛔ Source Playlist Ini [Gratis] Jangan Diperjualbelikan ⛔😎"
